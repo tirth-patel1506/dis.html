@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            padding: 0;
+            font-family: Arial;
+            border: 10px solid black;
+        }
+
+        .header {
+            background: lightgrey;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header h2 {
+            margin: 5;
+        }
+
+        .search {
+            padding: 10px;
+            width: 250px;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 25px;
+            align-items: center;
+            font-weight: bold;
+
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 50px;
+            padding: 20px;
+            
+            
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            position: relative;
+            height: 500px;
+            border: 1px solid black;
+
+        }
+        .t{
+            background-color: green;
+            color: white;
+            margin-inline-start: 0;
+            width: 10%;
+        }
+
+        .badge {
+            background-color: red;
+            color: white;
+            padding: 6px 8px;
+            font-size: 14px;
+            margin-bottom: 200px;
+        }
+        .p{
+            background-color: green;
+            color: white;
+        }
+
+        .rating {
+            color: goldenrod;
+            margin: 5px 0;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 21px;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: grey;
+            font-size: 17px;
+        }
+
+        button {
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            padding: 11px;
+            font-size: large;
+        }
+
+        
+        .price_btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        #search_icon {
+            display: flex;
+            align-items: center;
+        }
+        .u{
+             background-color: green;
+            color: white;
+            margin-top: 10px;
+            width: 10%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div>
+            <h2>E-Grocery Super Market</h2>
+            <p>Whatever the ossasion, we've got you covered.</p>
+            <div id="search_icon">
+                <input class="search" type="text" placeholder="Search E-Grocery Super Market">
+                <img src="https://c8.alamy.com/comp/R1T9PM/search-vector-icon-isolated-on-transparent-background-search-transparency-logo-concept-R1T9PM.jpg" alt="" height="39px"
+                    width="39px">
+            </div>
+        </div>
+        <div>
+            <img src="https://thumbs.dreamstime.com/b/dallas-texas-united-states-photograph-amazon-logo-computer-screen-amazon-logo-computer-screen-117537342.jpg" alt="" height="150px" width="270px">
+        </div>
+    </div>
+    <div class="top-bar">
+        <p>26 product found</p>
+        <div class="right">
+            <select>
+                <option value="1">10</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select>
+
+            <select>
+                <option>Sort by: Featured</option>
+                <option>Price Low to High</option>
+                <option>Price High to Low</option>
+            </select>
+        </div>
+    </div>
+    <div class="container">
+        <div class="card">
+            <span class="badge">sale</span><br>
+            <br><span class="p">100%</span>
+            <img src="https://www.bbassets.com/media/uploads/p/l/264456_7-haldirams-namkeen-bhujia-sev.jpg" alt=""
+                height="250" width="300">
+            <h1>Haldiram Bhujia Sev</h1>
+            <h3>Bhujia Sev</h3>
+            
+            
+            <div class="price_btn">
+                <p class="price">$21 <span class="old-price">$30</span></p>
+                <button class="add-btn">+ADD</button>
+            </div>
+
+        </div>
+        <div class="card">
+            <img src="https://rukminim2.flixcart.com/image/480/480/xif0q/cookie-biscuit/a/w/e/300-aata-1-pankaj-original-imagwehj2xj8qkbj.jpeg?q=90"
+                alt="" height="300" width="300">
+            <h1>Csookies</h1>
+            <h4> Biscuit</h4>
+            
+            <div class="price_btn">
+                <p class="price">$20 <span class="old-price">$35</span></p>
+                <button>+ADD</button>
+            </div>
+        </div>
+        <div class="card">
+            <span class="badge">Buy 2 get 1 Free</span><br>
+            <img src="https://www.bbassets.com/media/uploads/p/l/40120606_19-cadbury-dairy-milk-silk-valentine-special-gift-pack-heart-pop.jpg" alt="" height="290" width="250">
+            <h1>Dairy Milk</h1>
+            <h4>Dairy Milk</h4>
+            
+            <div class="price_btn">
+                <p class="price">$5 <span class="old-price">$15</span></p>
+                <button>+ADD</button>
+            </div>
+        </div>
+        <div class="card">
+            <span class="badge">Sale</span><br>
+            <img src="https://m.media-amazon.com/images/I/711vAJ8fWlL._AC_UF894,1000_QL80_.jpg" alt="" height="300"
+                width="250">
+            <h1>Lay's Chips</h1>
+            <h4>Cream & Onion</h4>
+            
+            <div class="price_btn">
+                <p class="price">$9 <span class="old-price">$20</span></p>
+                <button>+ADD</button>
+            </div>
+
+        </div>
+        <div class="product-grid">
+            <div class="card">
+                <img src="https://m.media-amazon.com/images/I/71titdSOl6L._AC_UF894,1000_QL80_.jpg"
+                    alt="" height="300" width="330">
+                <h1>Istance popcorn</h1>
+                <h4>Classic Salted</h4>
+                
+                <div class="price_btn">
+                    <p class="price">$9 <span class="old-price">$20</span></p>
+                    <button>+ADD</button>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <span class="badge">Buy 2 get 1 Free</span><br>
+            <div class="u">50%</div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnM3tPXCzmJZ00grCzw-fnGk2F7QXAL2hSvA&s" alt="" height="280" width="250">
+            <h1>Dairy Milk</h1>
+            <h4>Dairy Milk</h4>
+            
+            <div class="price_btn">
+                <p class="price">$20 <span class="old-price">$30</span></p>
+                <button>+ADD</button>
+            </div>
+
+        </div>
+        <div class="card">
+            <img src="https://www.bbassets.com/media/uploads/p/l/264456_7-haldirams-namkeen-bhujia-sev.jpg" alt=""
+                height="301" width="300">
+            <h1>Haldiram Bhujia Sev</h1>
+            <h3>Bhujia Sev</h3>
+            
+            <div class="price_btn">
+                <p class="price">$20 <span class="old-price">$30</span></p>
+                <button class="add-btn">+ADD</button>
+            </div>
+        </div>
+        <div class="card">
+            <span class="badge">sale</span><br>
+            <img src="https://m.media-amazon.com/images/I/51olkvGcdKL.jpg" alt="" height="287" width="250">
+            <h1>Epigamia</h1>
+            <h4>Epigamia</h4>
+            
+            <div class="price_btn">
+                <p class="price">$9 <span class="old-price">$20</span></p>
+                <button>+ADD</button>
+            </div>
+
+        </div>
+        <div class="card">
+            <div class="t">50%</div>
+            <img src="https://naturalicecreams.in/wp-content/uploads/2023/11/500GM_Ice-Cream-Container_Choco-Cream_Lid.jpg"
+                alt="" height="290" width="250">
+                
+            <h1>Kwality wall's</h1>
+            <h4>chocolate</h4>
+            <div class="price_btn">
+                <p class="price">$20 <span class="old-price">$40</span></p>
+                <button>+ADD</button>
+            </div>
+
+        </div>
+        <div class="card">
+            <span class="badge">Buy 2 get 1 Free</span><br>
+            <img src="https://m.media-amazon.com/images/I/81C02HpvT0L.jpg" alt="" height="275" width="250">
+            <h4>Saffola masala Oats</h4>
+            <h4>Classic Masala</h4>
+            
+            <div class="price_btn">
+                <p class="price">$6 <span class="old-price">$15</span></p>
+                <button>+ADD</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
